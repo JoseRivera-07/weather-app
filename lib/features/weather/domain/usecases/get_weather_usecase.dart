@@ -4,11 +4,11 @@ import '../repositories/weather_repository.dart';
 // Usecase: representa UNA acción concreta que el usuario puede realizar.
 // Su único trabajo es cooordinar entre la UI y el repositorio
 
-class GetWeatherUsecase {
+class GetWeatherUseCase {
   // Recibe el repositorio como dependencia (no lo crea él mismo)
   final WeatherRepository repository;
 
-  GetWeatherUsecase(this.repository);
+  GetWeatherUseCase(this.repository);
 
   // Método principal. obtiene clima por GPS
   // La UI llama a esto sin saber nada de HTTP ni APIs
